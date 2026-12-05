@@ -19,7 +19,7 @@ cymem==2.0.8
 discord==2.3.2
 discord.py==2.3.2
 fake-useragent==1.4.0
-filelock==3.13.1
+filelock==4.3.0
 frozenlist==1.4.0
 fsspec==2023.12.0
 goose3==3.1.17
